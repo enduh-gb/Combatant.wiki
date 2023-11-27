@@ -1,5 +1,5 @@
 <p align="center">
-    <img width="750" src="https://github.com/ScratchyFireGithub/Combatant/assets/84264030/302e2041-0dfd-4feb-ba54-d6b90da096b8" alt="Weapons">
+    <img width="700" src="https://github.com/ScratchyFireGithub/Combatant/assets/84264030/302e2041-0dfd-4feb-ba54-d6b90da096b8" alt="Weapons">
 </p>
 
 As of now, this mod only contains one weapon. However, this weapon is a versatile one, and not just a sword reskin. This weapon is the Aethers' Horn.
