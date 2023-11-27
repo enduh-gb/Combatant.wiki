@@ -1,5 +1,5 @@
 <p align="center">
-    <img width="500" src="https://github.com/ScratchyFireGithub/Combatant/assets/84264030/1eaba825-9875-4a2f-837f-208346be2c5e" alt="FAQ">
+    <img width="750" src="https://github.com/ScratchyFireGithub/Combatant/assets/84264030/1eaba825-9875-4a2f-837f-208346be2c5e" alt="FAQ">
 </p>
 
 * -**What is this mod about?** This mod is about changing Minecraft's combat with new enchants, mechanics and weapons, but not adding 50 new ores, to keep it fresh.
